@@ -2,6 +2,7 @@
   <Project Path="char/char.csproj" Id="719967ee-356e-4194-a25d-d4f49e63937a" />
   <Project Path="cw/lab2_2.csproj" Id="bf8c5daa-76b9-479a-900e-fdcbfebf79d6" />
   <Project Path="cycles/cycles.csproj" Id="2abe9763-29a3-45d1-a8cd-674635acefd0" />
+  <Project Path="lab10_1/lab10_1.csproj" Id="38080dd6-8ef3-4ffe-8663-55c3dc88a5c0" />
   <Project Path="lab1_2/lab1_2.csproj" />
   <Project Path="lab1_3/lab1_3.csproj" Id="87f97c08-9303-43bb-a94f-15bd7aa0cd7b" />
   <Project Path="lab3_1/lab3_1.csproj" Id="673b08be-7ac9-4062-85d2-196118648f52" />
@@ -16,6 +17,7 @@
   <Project Path="lab8_1/lab8_1.csproj" Id="9b40bcac-3bb8-45ee-a2a9-70c73acf112c" />
   <Project Path="lab9_1/lab9_1.csproj" Id="e97e2ca6-edc3-4d48-b62a-363d3693a837" />
   <Project Path="mass/mass.csproj" Id="08aa80f5-7aa3-4f87-9594-8a63ee5b71fd" />
+  <Project Path="nasledovanie/nasledovanie.csproj" Id="aec14684-9e0b-4044-8f2e-0c7bea9b0b56" />
   <Project Path="OOP/OOP.csproj" Id="ec9d26ff-0b8c-493b-b6da-738c68c3bfbd" />
   <Project Path="OurClassLibruary/OurLibrary.csproj" Id="7318156f-8df8-4b3c-bb60-e21dbbd729ab" />
   <Project Path="structures/structures.csproj" Id="ef332ba8-ce7e-464a-b79a-78cac9b92a9a" />
