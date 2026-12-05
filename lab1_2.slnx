@@ -21,5 +21,6 @@
   <Project Path="OOP/OOP.csproj" Id="ec9d26ff-0b8c-493b-b6da-738c68c3bfbd" />
   <Project Path="OurClassLibruary/OurLibrary.csproj" Id="7318156f-8df8-4b3c-bb60-e21dbbd729ab" />
   <Project Path="structures/structures.csproj" Id="ef332ba8-ce7e-464a-b79a-78cac9b92a9a" />
+  <Project Path="testoviy/testoviy.csproj" Id="9c03acc5-16e3-498b-bd49-1c10a009b075" />
   <Project Path="times/times.csproj" Id="a23c8740-0ee8-48b3-88aa-9f12bc30bcc2" />
 </Solution>
